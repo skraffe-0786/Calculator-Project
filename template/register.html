@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTER-PAGE</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'register.css' %}">
+</head>
+
+<body>
+    <div class="nav-bar">
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Career</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+        <button type="submit" id="login-btn">LOGIN</button>
+    </div>
+    <form action="" method="post" class="page" >
+             {% csrf_token %}
+        <div class="register-page">
+             <div class="form">
+                <img id="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUucbcsJNZzdQXRRnCeIMwdcOoccqGgIRqJIRBcMUTig&s=10">
+
+            </div>
+            <div class="details">
+                <div class="register">
+                    <div class="register-form">
+                        <h1 id="heading">REGISTER-FORM</h1>
+                        <label>First Name</label>
+                        <input type="text" required      placeholder="enter your name" name="First_name">
+                        <label>Last Name</label>
+                        <input type="text" required      placeholder="enter your last name" name="Last_name">
+                        <label>Email</label>
+                        <input type="email" required placeholder="enter email" name="email">
+                        <label>Password</label>
+                        <input type="password" required  name="Password">
+                        <label>Confirm Password</label>
+                        <input type="password" required name="confirm">
+                        <button id="btn" type="submit" >Register</button>
+                    </div>
+                </div>
+            </div>
+            {{error}}
+    </form>
+    
+
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+.addition{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(5, 23, 112);
+    padding: 10px;
+    margin: 10px;
+    box-shadow: 10px 10px 10px rgb(192, 190, 185);
+    border-radius: 10px;
+    gap: 20px;
+    
+}
+body{
+    background-color: rgb(86, 141, 207);
+}
+input{
+    width: 20%;
+   
+    
+}
+#btn{
+    width: 10%;
+}
